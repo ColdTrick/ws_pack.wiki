@@ -1,13 +1,13 @@
 This method allows you to get API application tokens.
 
-- Path: /services/api/rest/[[response format|Response]]/?method=auth.get_api_keys
-- Method: GET
+- Path: `/services/api/rest/[[response format|Response]]/?method=auth.get_api_keys`
+- Method: `GET`
 - Requires API authentication: No
 - Requires user authentication: No
 
-** Parameters
+## Parameters
 
-*** application_id
+### application_id
 
-Type: string
+Type: `string`
 Required: Yes

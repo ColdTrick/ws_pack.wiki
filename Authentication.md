@@ -1,3 +1,3 @@
 All API calls related to authentication are listed below.
 
-- [[Get API keys|auth\get_api_key]]
+- [[Get API keys|get_api_key]]

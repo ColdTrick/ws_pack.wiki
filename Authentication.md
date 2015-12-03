@@ -13,7 +13,7 @@ Also have a look at [the Elgg documentation](http://learn.elgg.org/en/latest/gui
 
 ### HMAC
 
-This is best explained on [the Elgg documentation](http://learn.elgg.org/en/2.0/guides/web-services/hmac.html) website.
+This is best explained on [the Elgg documentation](http://learn.elgg.org/en/latest/guides/web-services/hmac.html) website.
 
 ## How to use the user token
 
@@ -21,4 +21,4 @@ If you have a valid [[user token|Get token]] you can use it by passing it as the
 
 Please note that user tokens are only valid for a certain period (default 60 minutes) after which you'll have request a new user token.
 
-Also have a look at [the Elgg documentation](http://learn.elgg.org/en/2.0/guides/web-services.html#user-authentication).
+Also have a look at [the Elgg documentation](http://learn.elgg.org/en/latest/guides/web-services.html#user-authentication).

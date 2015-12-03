@@ -47,3 +47,28 @@ Any additional information you wish to add to the application.
 
 ## [[Response codes|Response codes]]
 
+### Success result
+
+```xml
+<?xml version='1.0' encoding='UTF-8'?>
+<elgg>
+	<status type="integer">0</status>
+	<result type="array">
+		<api_key type="string">your_api_key</api_key>
+		<secret type="string">your_api_secret</secret>
+	</result>
+</elgg>
+```
+
+### Error codes
+
+Other than the [[default error codes|Response codes#Default error codes]] the following codes can be returned.
+
+#### -100
+
+The application is already registered in the system, but is has not yet been approved by a site administrator. 
+Until a site administrator approves your application you can't get application keys.
+
+#### -110
+
+Application API registration has been disabled. This means no new applications can be registered, all existing applications will still function as before.

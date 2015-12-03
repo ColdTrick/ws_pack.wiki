@@ -51,6 +51,7 @@ As you can see under `elgg` there is an attribute `status` this contains the sta
 ```
 
 Here under `elgg` the `status` code is `-1`, this indicates a generic error.
+The `message` attribute will contain a readable explanation of the error.
 
 ### Default error codes
 

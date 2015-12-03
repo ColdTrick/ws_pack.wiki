@@ -62,7 +62,7 @@ Any additional information you wish to add to the application.
 
 ### Error codes
 
-Other than the [[default error codes|Response codes#Default error codes]] the following codes can be returned.
+Other than the [[default error codes|Response codes#default error codes]] the following codes can be returned.
 
 #### -100
 
